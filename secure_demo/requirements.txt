@@ -1,0 +1,1 @@
+Flask>=3.0,<4.0\nFlask-WTF>=1.2,<2.0\nWerkzeug>=3.0,<4.0\n
